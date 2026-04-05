@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  --font-romantic: "Dancing Script", cursive;
+  --color-pastel-pink: #fce4ec;
+  --color-pastel-purple: #f3e5f5;
+  --color-pastel-cream: #fff9f0;
+  --color-romantic-pink: #f06292;
+}
+
+body {
+  @apply bg-pastel-cream text-gray-800 overflow-x-hidden;
+}
+
+.romantic-gradient {
+  background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 50%, #fff9f0 100%);
+}
+
+.card-shadow {
+  box-shadow: 0 10px 25px -5px rgba(240, 98, 146, 0.1), 0 8px 10px -6px rgba(240, 98, 146, 0.1);
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .transform-style-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+}
